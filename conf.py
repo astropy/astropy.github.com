@@ -94,6 +94,7 @@ linkcheck_ignore = [
     "https://astropy.slack.com",
     "https://numfocus.medium.com/",
     "https://numfocus.myspreadshop.com/",
+    "https://adsabs.harvard.edu/",
     "https://ui.adsabs.harvard.edu/",
     "https://www.astrobetter.com/",
     # This page has cloudflare captcha on it
